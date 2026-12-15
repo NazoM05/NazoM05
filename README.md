@@ -1,4 +1,4 @@
-# Olá, eu sou o Thiago Müller 👋
+<p align="center"><img src="banner.svg" alt="Thiago Müller" width="100%"></p>
 
 Técnico em Informática formado pela Escola Técnica José César de Mesquita. Foco em desenvolvimento back-end com Java e Spring Boot, com interesse em entender a lógica, os dados e a estrutura que fazem um sistema funcionar.
 
